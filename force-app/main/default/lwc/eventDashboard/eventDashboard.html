@@ -1,0 +1,33 @@
+<template>
+  <lightning-card title="Community Events Calendar" icon-name="standard:event">
+    <div class="slds-var-m-around_medium slds-grid slds-wrap slds-gutters">
+      <div class="slds-col slds-size_1-of-1 slds-medium-size_4-of-12">
+        <lightning-combobox name="userFilter" label="Filter by User" value={selectedUser} options={userOptions}
+          onchange={handleUserChange}>
+        </lightning-combobox>
+      </div>
+      <div class="slds-col slds-size_1-of-1 slds-medium-size_4-of-12">
+        <lightning-combobox name="typeFilter" label="Filter by Type" value={selectedType} options={typeOptions}
+          onchange={handleTypeChange}>
+        </lightning-combobox>
+      </div>
+    </div>
+
+    <div class="slds-var-p-around_medium">
+      <template if:true={events.data}>
+        <div class="slds-grid slds-wrap slds-gutters">
+          <template for:each={events.data} for:item="evt">
+            <div key={evt.Id} class="slds-col slds-size_1-of-1 slds-medium-size_4-of-12 slds-var-m-bottom_small">
+              <div class="slds-box slds-theme_default event-card" style={evt.Color_Style}>
+                <div class="slds-text-heading_small slds-var-m-bottom_x-small">{evt.Name}</div>
+                <p><strong>Date:</strong> {evt.Start_Date__c}</p>
+                <p><strong>Status:</strong> {evt.Status__c}</p>
+                <p><strong>Type:</strong> {evt.Type__c}</p>
+              </div>
+            </div>
+          </template>
+        </div>
+      </template>
+    </div>
+  </lightning-card>
+</template>

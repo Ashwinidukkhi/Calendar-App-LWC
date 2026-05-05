@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Calendar">
+        <lightning-button label="New Event" onclick={handleNew} slot="actions"></lightning-button>
+
+        <template for:each={events} for:item="evt">
+            <div key={evt.Id} class="slds-box slds-m-top_small">
+                <b>{evt.Name}</b>
+                <p>{evt.Start_DateTime__c}</p>
+                <lightning-button label="Delete" data-id={evt.Id} onclick={handleDelete}>
+                </lightning-button>
+            </div>
+        </template>
+    </lightning-card>
+
+    <c-calendar-modal onsuccess={handleModalSuccess}></c-calendar-modal>
+</template>
