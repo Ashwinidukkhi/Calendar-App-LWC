@@ -1,18 +1,112 @@
-# Salesforce DX Project: Next Steps
 
-Now that you’ve created a Salesforce DX project, what’s next? Here are some documentation resources to get you started.
+# Salesforce Calendar Application
 
-## How Do You Plan to Deploy Your Changes?
+## 📌 Project Overview
 
-Do you want to deploy a set of changes, or create a self-contained application? Choose a [development model](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models).
+The Salesforce Calendar Application is a Salesforce-based application designed to manage and organize daily events, tasks, and scheduled activities efficiently.
 
-## Configure Your Salesforce DX Project
+It helps users create, manage, track, and monitor their schedules within Salesforce, improving time management and productivity.
 
-The `sfdx-project.json` file contains useful configuration information for your project. See [Salesforce DX Project Configuration](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm) in the _Salesforce DX Developer Guide_ for details about this file.
+## 🎯 Objectives
 
-## Read All About It
+- Manage daily events and tasks.
+- Schedule and track important activities.
+- Organize activities using custom objects and fields.
+- Improve productivity through automation.
+- Provide secure access to records based on user permissions.
 
-- [Salesforce Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
-- [Salesforce CLI Setup Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_intro.htm)
-- [Salesforce DX Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_intro.htm)
-- [Salesforce CLI Command Reference](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference.htm)
+## 🛠️ Technologies Used
+
+- Salesforce CRM
+- Salesforce Lightning Platform
+- Apex Programming
+- SOQL (Salesforce Object Query Language)
+- Lightning Web Components (LWC)
+- Salesforce Flow
+- Validation Rules
+- Reports and Dashboards
+
+## ⚙️ Key Features
+
+1. **Event Management:** Create, update, and manage calendar events.
+2. **Task Management:** Track pending and completed tasks.
+3. **Activity Scheduling:** Schedule activities for specific dates and times.
+4. **Custom Objects and Fields:** Store and organize application data.
+5. **Automation:** Use Salesforce Flow and Apex triggers to automate business processes.
+6. **Data Validation:** Implement validation rules to maintain data accuracy.
+7. **User Access Management:** Configure profiles, roles, and permission sets.
+8. **Reports and Dashboards:** Monitor scheduled activities and task status.
+
+## 🏗️ Salesforce Components
+
+| Component | Purpose |
+|---|---|
+| Custom Objects | Store application-specific data |
+| Custom Fields | Maintain event and task details |
+| Apex Classes | Implement business logic |
+| Apex Triggers | Automate record operations |
+| Lightning Web Components | Build interactive user interfaces |
+| Salesforce Flow | Automate business processes |
+| Validation Rules | Maintain data accuracy |
+| Reports & Dashboards | Track activities |
+
+## 📂 Project Structure
+
+```text
+force-app/
+ └── main/
+     └── default/
+         ├── classes/
+         ├── triggers/
+         ├── lwc/
+         ├── objects/
+         ├── flows/
+         ├── layouts/
+         └── permissionsets/
+
+sfdx-project.json
+README.md
+```
+
+## 🚀 Installation and Setup
+
+1. Install Visual Studio Code.
+2. Install Salesforce CLI.
+3. Install Salesforce Extension Pack.
+4. Clone or download this repository.
+5. Open the project in VS Code.
+6. Authorize your Salesforce Developer Org.
+
+### Deploy the Project
+
+Run the following command in the VS Code terminal:
+
+```bash
+sf project deploy start
+```
+
+### Open Salesforce Org
+
+```bash
+sf org open
+```
+
+## 📈 Future Enhancements
+
+- Add calendar reminders and notifications.
+- Implement recurring events.
+- Add calendar filtering options.
+- Improve the user interface using Lightning Web Components.
+- Integrate email notifications.
+
+## 👩‍💻 Author
+
+**Ashwini Dukkhi**
+
+B.Tech Computer Science Engineering (AI)
+
+Technocrats Institute of Technology Excellence
+
+## 📄 License
+
+This project is developed for educational and learning purposes.
