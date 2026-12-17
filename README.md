@@ -1,112 +1,22 @@
 
-# Salesforce Calendar Application
+## 📸 Project Screenshots
 
-## 📌 Project Overview
+### 1. Calendar Week View
 
-The Salesforce Calendar Application is a Salesforce-based application designed to manage and organize daily events, tasks, and scheduled activities efficiently.
+Displays scheduled events in a weekly calendar format with dates and time slots.
 
-It helps users create, manage, track, and monitor their schedules within Salesforce, improving time management and productivity.
+![Calendar Week View](screenshots/calendar-week-view.png)
 
-## 🎯 Objectives
+### 2. Events Management
 
-- Manage daily events and tasks.
-- Schedule and track important activities.
-- Organize activities using custom objects and fields.
-- Improve productivity through automation.
-- Provide secure access to records based on user permissions.
+Displays the list of created events in Salesforce, allowing users to access event records.
 
-## 🛠️ Technologies Used
+![Events List](screenshots/events-list.png)
 
-- Salesforce CRM
-- Salesforce Lightning Platform
-- Apex Programming
-- SOQL (Salesforce Object Query Language)
-- Lightning Web Components (LWC)
-- Salesforce Flow
-- Validation Rules
-- Reports and Dashboards
+## 💡 Current Project Status
 
-## ⚙️ Key Features
+The Salesforce Calendar Event App has been configured in Salesforce Developer Edition.
 
-1. **Event Management:** Create, update, and manage calendar events.
-2. **Task Management:** Track pending and completed tasks.
-3. **Activity Scheduling:** Schedule activities for specific dates and times.
-4. **Custom Objects and Fields:** Store and organize application data.
-5. **Automation:** Use Salesforce Flow and Apex triggers to automate business processes.
-6. **Data Validation:** Implement validation rules to maintain data accuracy.
-7. **User Access Management:** Configure profiles, roles, and permission sets.
-8. **Reports and Dashboards:** Monitor scheduled activities and task status.
+The application includes a Calendar interface and Events management interface.
 
-## 🏗️ Salesforce Components
-
-| Component | Purpose |
-|---|---|
-| Custom Objects | Store application-specific data |
-| Custom Fields | Maintain event and task details |
-| Apex Classes | Implement business logic |
-| Apex Triggers | Automate record operations |
-| Lightning Web Components | Build interactive user interfaces |
-| Salesforce Flow | Automate business processes |
-| Validation Rules | Maintain data accuracy |
-| Reports & Dashboards | Track activities |
-
-## 📂 Project Structure
-
-```text
-force-app/
- └── main/
-     └── default/
-         ├── classes/
-         ├── triggers/
-         ├── lwc/
-         ├── objects/
-         ├── flows/
-         ├── layouts/
-         └── permissionsets/
-
-sfdx-project.json
-README.md
-```
-
-## 🚀 Installation and Setup
-
-1. Install Visual Studio Code.
-2. Install Salesforce CLI.
-3. Install Salesforce Extension Pack.
-4. Clone or download this repository.
-5. Open the project in VS Code.
-6. Authorize your Salesforce Developer Org.
-
-### Deploy the Project
-
-Run the following command in the VS Code terminal:
-
-```bash
-sf project deploy start
-```
-
-### Open Salesforce Org
-
-```bash
-sf org open
-```
-
-## 📈 Future Enhancements
-
-- Add calendar reminders and notifications.
-- Implement recurring events.
-- Add calendar filtering options.
-- Improve the user interface using Lightning Web Components.
-- Integrate email notifications.
-
-## 👩‍💻 Author
-
-**Ashwini Dukkhi**
-
-B.Tech Computer Science Engineering (AI)
-
-Technocrats Institute of Technology Excellence
-
-## 📄 License
-
-This project is developed for educational and learning purposes.
+Additional functionalities are being developed as part of the project roadmap.
